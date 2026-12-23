@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Omkar S. Tupe — Student at NIAT (NxtWave), Alard University. Interactive portfolio featuring MaskMate and FeatherLight.">
   <title>Omkar S. Tupe — Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,16 +24,23 @@
     <!-- Fixed Nav (92u) -->
     <header class="site-nav" id="site-nav">
       <a class="nav-brand" href="#top" data-jump-s="0">
-        <svg class="brand-svg" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+        <svg class="brand-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <defs>
-            <linearGradient id="goldBarGrad" x1="0" y1="0" x2="30" y2="24" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#f4d898" />
-              <stop offset="100%" stop-color="#c8913f" />
+            <linearGradient id="goldBarGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f7e6c4" />
+              <stop offset="50%" stop-color="#e7bd64" />
+              <stop offset="100%" stop-color="#a56e36" />
+            </linearGradient>
+            <linearGradient id="goldRimGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e7bd64" stop-opacity="0.65" />
+              <stop offset="100%" stop-color="#a56e36" stop-opacity="0.25" />
             </linearGradient>
           </defs>
-          <polygon points="4,22 10,2 14,2 8,22" fill="url(#goldBarGrad)" />
-          <polygon points="12,22 18,2 22,2 16,22" fill="url(#goldBarGrad)" />
-          <polygon points="20,22 26,2 30,2 24,22" fill="url(#goldBarGrad)" />
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#151210" stroke="url(#goldRimGrad)" stroke-width="2" />
+          <path d="M32 13C21.5 13 13 21.5 13 32C13 42.5 21.5 51 32 51C42.5 51 51 42.5 51 32" stroke="url(#goldBarGrad)" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M22 25H46" stroke="url(#goldBarGrad)" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M34 25V44" stroke="url(#goldBarGrad)" stroke-width="3.6" stroke-linecap="round" />
+          <circle cx="49" cy="18" r="3.4" fill="#f7e6c4" />
         </svg>
         <span class="brand-text">Omkar S. Tupe</span>
       </a>
@@ -111,7 +119,9 @@
     <main id="dashboard-card" class="dashboard-card" tabindex="-1" aria-label="Omkar S. Tupe Interactive Portfolio">
       <aside class="dash-sidebar" aria-label="Dashboard sections">
         <div class="dash-profile-mini">
-          <span class="dash-avatar" aria-hidden="true">OST</span>
+          <span class="dash-avatar" aria-hidden="true">
+            <img src="favicon.svg" alt="" width="38" height="38">
+          </span>
           <div>
             <div class="dash-name">Omkar S. Tupe</div>
             <div class="dash-sub">NIAT · Alard University</div>
