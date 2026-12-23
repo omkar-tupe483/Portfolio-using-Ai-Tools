@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omkar S. Tupe — Student at NIAT (NxtWave), Alard University. Interactive portfolio featuring MaskMate and FeatherLight.">
+  <title>Omkar S. Tupe — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#dashboard-card">Skip to Portfolio Dashboard</a>
+
+  <!-- Scroll length track: 18 story-units * 0.22 * 100vh + 100vh -->
+  <div id="track" aria-hidden="true"></div>
+
+  <!-- Fixed Stage -->
+  <div id="stage">
+    <canvas id="gl-canvas" aria-hidden="true"></canvas>
+
+    <!-- Fixed Nav (92u) -->
+    <header class="site-nav" id="site-nav">
+      <a class="nav-brand" href="#top" data-jump-s="0">
+        <svg class="brand-svg" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldBarGrad" x1="0" y1="0" x2="30" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f4d898" />
+              <stop offset="100%" stop-color="#c8913f" />
+            </linearGradient>
+          </defs>
+          <polygon points="4,22 10,2 14,2 8,22" fill="url(#goldBarGrad)" />
+          <polygon points="12,22 18,2 22,2 16,22" fill="url(#goldBarGrad)" />
+          <polygon points="20,22 26,2 30,2 24,22" fill="url(#goldBarGrad)" />
+        </svg>
+        <span class="brand-text">Omkar S. Tupe</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <button type="button" class="nav-link" data-jump-s="18" data-tab="projects">PROJECTS</button>
+        <button type="button" class="nav-link" data-jump-s="18" data-tab="skills">SKILLS</button>
+        <button type="button" class="nav-link" data-jump-s="18" data-tab="certifications">CERTIFICATIONS</button>
+        <button type="button" class="nav-link" data-jump-s="18" data-tab="contact">CONTACT</button>
+      </nav>
+
+      <div class="nav-cta-wrap">
+        <button type="button" class="pill-dark nav-cta" data-jump-s="18" data-tab="contact">GET IN TOUCH</button>
+      </div>
+    </header>
+
+    <!-- Moment 1: Hero -->
+    <section id="moment-hero" class="story-moment moment-hero" aria-label="Introduction">
+      <p class="eyebrow" data-scramble="NIAT (NXTWAVE) · ALARD UNIVERSITY">
+        <span class="ring-icon" aria-hidden="true"></span>
+        <span class="scramble-text">NIAT (NXTWAVE) · ALARD UNIVERSITY</span>
+      </p>
+      <h1 class="hero-title">
+        <span class="scramble-line" data-scramble="Omkar S. Tupe">Omkar S. Tupe</span>
+        <span class="scramble-line" data-scramble="Web &amp; Local-First Apps" data-delay="0.27">Web &amp; Local-First Apps</span>
+      </h1>
+      <p class="hero-desc">
+        Student at NIAT (NxtWave), Alard University. Builds privacy-respecting web apps and offline tools that run locally without telemetry.
+      </p>
+      <div class="hero-actions">
+        <button type="button" class="pill-white" id="hero-primary-btn" data-jump-s="18" data-tab="projects">
+          <span>EXPLORE PROJECTS</span>
+          <span class="gold-plus" aria-hidden="true">+</span>
+        </button>
+        <a class="pill-dark" id="hero-github-btn" href="https://github.com/omkar-tupe483" target="_blank" rel="noopener noreferrer">
+          GITHUB
+        </a>
+        <a class="pill-dark" id="hero-linkedin-btn" href="https://www.linkedin.com/in/omkar-tupe-456b5542a/" target="_blank" rel="noopener noreferrer">
+          LINKEDIN
+        </a>
+        <a class="pill-dark" id="hero-email-btn" href="mailto:tupeomkar483@gmail.com">
+          EMAIL
+        </a>
+      </div>
+      <p class="scroll-hint" aria-hidden="true">Scroll to explore story &darr;</p>
+    </section>
+
+    <!-- Moment 2: Section B (About / Focus) -->
+    <section id="moment-b" class="story-moment moment-b" aria-label="Engineering Focus">
+      <p class="eyebrow" data-scramble="LOCAL-FIRST ENGINEERING">
+        <span class="ring-icon" aria-hidden="true"></span>
+        <span class="scramble-text">LOCAL-FIRST ENGINEERING</span>
+      </p>
+      <h2 class="section-b-title">
+        <span class="scramble-line" data-scramble="Zero Telemetry.">Zero Telemetry.</span>
+        <span class="scramble-line" data-scramble="Built to Run Locally." data-delay="0.27">Built to Run Locally.</span>
+      </h2>
+      <p class="section-b-desc">
+        From browser-only PII sanitization to offline AI system optimization, every tool is engineered to keep user data on the device.
+      </p>
+    </section>
+
+    <!-- Moment 3: Section C (Transition) -->
+    <section id="moment-c" class="story-moment moment-c" aria-label="Selected Work">
+      <p class="eyebrow eyebrow-center" data-scramble="THE PORTFOLIO">
+        <span class="ring-icon" aria-hidden="true"></span>
+        <span class="scramble-text">THE PORTFOLIO</span>
+      </p>
+      <h2 class="section-c-title">
+        <span class="scramble-line" data-scramble="Selected Projects &amp;">Selected Projects &amp;</span>
+        <span class="scramble-line" data-scramble="Technical Credentials" data-delay="0.27">Technical Credentials</span>
+      </h2>
+    </section>
+
+    <!-- Moment 4: Rising Portfolio Dashboard Card -->
+    <main id="dashboard-card" class="dashboard-card" tabindex="-1" aria-label="Omkar S. Tupe Interactive Portfolio">
+      <aside class="dash-sidebar" aria-label="Dashboard sections">
+        <div class="dash-profile-mini">
+          <span class="dash-avatar" aria-hidden="true">OST</span>
+          <div>
+            <div class="dash-name">Omkar S. Tupe</div>
+            <div class="dash-sub">NIAT · Alard University</div>
+          </div>
+        </div>
+
+        <ul class="dash-nav" role="tablist" aria-label="Portfolio tabs">
+          <li><button type="button" role="tab" class="dash-tab is-active" data-tab-btn="projects" aria-selected="true">Projects</button></li>
+          <li><button type="button" role="tab" class="dash-tab" data-tab-btn="skills" aria-selected="false">Skills &amp; IoT</button></li>
+          <li><button type="button" role="tab" class="dash-tab" data-tab-btn="certifications" aria-selected="false">Certifications</button></li>
+          <li><button type="button" role="tab" class="dash-tab" data-tab-btn="contact" aria-selected="false">Contact</button></li>
+        </ul>
+
+        <div class="dash-sidebar-links">
+          <a href="https://github.com/omkar-tupe483" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          <a href="https://www.linkedin.com/in/omkar-tupe-456b5542a/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+          <a href="mailto:tupeomkar483@gmail.com">Email &nearr;</a>
+        </div>
+      </aside>
+
+      <div class="dash-main">
+        <!-- Mobile Tab Switcher -->
+        <div class="dash-mobile-tabs" role="tablist" aria-label="Mobile portfolio tabs">
+          <button type="button" role="tab" class="dash-tab-sm is-active" data-tab-btn="projects" aria-selected="true">Projects</button>
+          <button type="button" role="tab" class="dash-tab-sm" data-tab-btn="skills" aria-selected="false">Skills &amp; IoT</button>
+          <button type="button" role="tab" class="dash-tab-sm" data-tab-btn="certifications" aria-selected="false">Certifications</button>
+          <button type="button" role="tab" class="dash-tab-sm" data-tab-btn="contact" aria-selected="false">Contact</button>
+        </div>
+
+        <!-- TAB 1: PROJECTS (Default & Primary Focus) -->
+        <section class="dash-panel is-active" data-tab-panel="projects" aria-labelledby="panel-projects-h">
+          <div class="dash-topbar">
+            <div>
+              <h2 id="panel-projects-h" class="dash-heading">Featured Projects</h2>
+              <p class="dash-subheading">Local-first web apps and offline AI utilities</p>
+            </div>
+            <div class="dash-chips">
+              <span class="chip">Browser-Only</span>
+              <span class="chip chip-gold">Offline AI</span>
+            </div>
+          </div>
+
+          <div class="projects-stack">
+            <!-- Featured First: MaskMate -->
+            <article class="proj-card proj-card-featured">
+              <div class="proj-head">
+                <div class="proj-badges">
+                  <span class="chip chip-gold">Featured · 01</span>
+                  <span class="chip">100% Client-Side</span>
+                </div>
+                <a class="proj-link" href="https://github.com/omkar-tupe483/MaskMate" target="_blank" rel="noopener noreferrer">
+                  View Code on GitHub &nearr;
+                </a>
+              </div>
+              <h3 class="proj-title">MaskMate</h3>
+              <p class="proj-desc">
+                A 100% client-side PII detection and sanitization web application built with Vite, React, TypeScript, and Tailwind CSS. All scanning, checksum validation, redaction, and exports execute locally inside the browser with zero backend or external network dependencies.
+              </p>
+              <div class="proj-tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Vite</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </article>
+
+            <!-- Second Project: FeatherLight -->
+            <article class="proj-card">
+              <div class="proj-head">
+                <div class="proj-badges">
+                  <span class="chip">First Project · 02</span>
+                  <span class="chip">100% Offline AI</span>
+                </div>
+                <a class="proj-link" href="https://github.com/omkar-tupe483/FeatherLight" target="_blank" rel="noopener noreferrer">
+                  View Code on GitHub &nearr;
+                </a>
+              </div>
+              <h3 class="proj-title">FeatherLight</h3>
+              <p class="proj-desc">
+                Minimal, 100% local PC optimization for older laptops without bloat, ads, or third-party telemetry.
+              </p>
+              <ul class="proj-bullets">
+                <li><strong>100% Offline AI:</strong> Uses open-weight Gemma 3 4B (or local Gemma variants) served locally via Ollama so file names, processes, and hardware details never leave the laptop.</li>
+                <li><strong>Ironclad Safety Guardrails:</strong> Hard-codes Windows system directories, drivers, antivirus software, task manager, and personal folders (Documents, Desktop, Downloads) as immutable.</li>
+                <li><strong>Two-Stage Safe Clean:</strong> Explicit dry-run preview and cryptographic single-use confirmation token before any file is removed.</li>
+                <li><strong>Reversible Startup Optimizer:</strong> Automatic registry and folder backups with one-click restore.</li>
+                <li><strong>Drive Runway Target (80%):</strong> Reclaims temporary caches and thumbnail databases to keep storage under 80% capacity.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- TAB 2: SKILLS & IOT EXPERIENCE -->
+        <section class="dash-panel" data-tab-panel="skills" aria-labelledby="panel-skills-h" hidden>
+          <div class="dash-topbar">
+            <div>
+              <h2 id="panel-skills-h" class="dash-heading">Skills &amp; Experience</h2>
+              <p class="dash-subheading">Core languages, web foundations, and hands-on participation</p>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile">
+              <span class="kpi-label">Language</span>
+              <strong class="kpi-val">Python</strong>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Language</span>
+              <strong class="kpi-val">C++</strong>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Web Markup</span>
+              <strong class="kpi-val">HTML</strong>
+            </div>
+            <div class="kpi-tile">
+              <span class="kpi-label">Web Styling</span>
+              <strong class="kpi-val">CSS</strong>
+            </div>
+          </div>
+
+          <div class="exp-box">
+            <span class="chip chip-gold">Experience</span>
+            <h3 class="exp-title">IoT Participation</h3>
+            <p class="exp-desc">Participated in IoT.</p>
+          </div>
+        </section>
+
+        <!-- TAB 3: CERTIFICATIONS -->
+        <section class="dash-panel" data-tab-panel="certifications" aria-labelledby="panel-certs-h" hidden>
+          <div class="dash-topbar">
+            <div>
+              <h2 id="panel-certs-h" class="dash-heading">Certifications</h2>
+              <p class="dash-subheading">FutureSkills Prime (Nasscom) — Gold</p>
+            </div>
+          </div>
+
+          <div class="opp-grid">
+            <div class="opp-tile">
+              <span class="opp-issuer">FutureSkills Prime (Nasscom)</span>
+              <strong class="opp-title">Gen AI</strong>
+              <span class="chip chip-gold">Gold</span>
+            </div>
+            <div class="opp-tile">
+              <span class="opp-issuer">FutureSkills Prime (Nasscom)</span>
+              <strong class="opp-title">Python</strong>
+              <span class="chip chip-gold">Gold</span>
+            </div>
+            <div class="opp-tile">
+              <span class="opp-issuer">FutureSkills Prime (Nasscom)</span>
+              <strong class="opp-title">Python for AI</strong>
+              <span class="chip chip-gold">Gold</span>
+            </div>
+            <div class="opp-tile">
+              <span class="opp-issuer">FutureSkills Prime (Nasscom)</span>
+              <strong class="opp-title">Full Stack Web Development</strong>
+              <span class="chip chip-gold">Gold</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: CONTACT -->
+        <section class="dash-panel" data-tab-panel="contact" aria-labelledby="panel-contact-h" hidden>
+          <div class="dash-topbar">
+            <div>
+              <h2 id="panel-contact-h" class="dash-heading">Contact</h2>
+              <p class="dash-subheading">Direct channels for Omkar S. Tupe</p>
+            </div>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-lbl">Email</span>
+              <div class="contact-val-row">
+                <a class="proj-link" href="mailto:tupeomkar483@gmail.com">tupeomkar483@gmail.com</a>
+                <button type="button" class="chip chip-btn" data-copy-email="tupeomkar483@gmail.com">Copy</button>
+                <span class="copy-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-lbl">GitHub</span>
+              <a class="proj-link" href="https://github.com/omkar-tupe483" target="_blank" rel="noopener noreferrer">
+                github.com/omkar-tupe483 &nearr;
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-lbl">LinkedIn</span>
+              <a class="proj-link" href="https://www.linkedin.com/in/omkar-tupe-456b5542a/" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/omkar-tupe-456b5542a &nearr;
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
