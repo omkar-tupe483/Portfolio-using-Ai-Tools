@@ -719,6 +719,28 @@ body {
   width: 100%;
 }
 
+.pill-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(40, 36, 32, 0.85);
+  border: 1px solid rgba(231, 189, 100, 0.35);
+  color: var(--highlight);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.pill-pdf:hover {
+  background: rgba(231, 189, 100, 0.2);
+  border-color: var(--gold);
+  color: #ffffff;
+}
+
 /* Contact */
 .contact-list {
   display: flex;
