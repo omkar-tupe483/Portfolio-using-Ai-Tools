@@ -720,25 +720,85 @@ body {
 }
 
 .pill-pdf {
+  --pn-roll: 24px;
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 6px 14px;
+  justify-content: center;
+  height: 34px;
+  padding: 0 15px;
   border-radius: 999px;
-  background: rgba(40, 36, 32, 0.85);
-  border: 1px solid rgba(231, 189, 100, 0.35);
+  background: linear-gradient(180deg, #2f2923 0%, #1d1915 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(231, 189, 100, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 4px 10px -4px rgba(0, 0, 0, 0.7);
   color: var(--highlight);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
   text-decoration: none;
-  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.pill-pdf:hover {
-  background: rgba(231, 189, 100, 0.2);
-  border-color: var(--gold);
-  color: #ffffff;
+.pill-pdf__fill {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: -1;
+  width: var(--pn-fill, 220px);
+  height: var(--pn-fill, 220px);
+  margin: calc(var(--pn-fill, 220px) / -2) 0 0 calc(var(--pn-fill, 220px) / -2);
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--highlight) 0%, var(--gold) 100%);
+  transform: scale(0);
+  transition: transform 0.36s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+.pill-pdf__face,
+.pill-pdf__face-alt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pill-pdf__face-alt {
+  position: absolute;
+  inset: 0;
+  color: #0e0904;
+  transform: translateY(var(--pn-roll));
+}
+
+.pill-pdf:hover .pill-pdf__fill,
+.pill-pdf:focus-visible .pill-pdf__fill {
+  transform: scale(1);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pill-pdf:hover .pill-pdf__face,
+.pill-pdf:focus-visible .pill-pdf__face {
+  transform: translateY(calc(var(--pn-roll) * -1));
+  transition-duration: 0.5s;
+}
+
+.pill-pdf:hover .pill-pdf__face-alt,
+.pill-pdf:focus-visible .pill-pdf__face-alt {
+  transform: translateY(0);
+  transition-duration: 0.5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pill-pdf__fill,
+  .pill-pdf__face,
+  .pill-pdf__face-alt {
+    transition: none;
+  }
 }
 
 /* Contact */
