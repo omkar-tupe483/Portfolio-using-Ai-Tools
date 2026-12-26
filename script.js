@@ -256,9 +256,6 @@ document.addEventListener("DOMContentLoaded", () => {
       panel.classList.toggle("is-active", active);
       panel.hidden = !active;
     });
-    if (tabName === "certifications") {
-      requestAnimationFrame(measurePdfPills);
-    }
   }
 
   tabButtons.forEach((btn) => {
@@ -297,20 +294,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   window.addEventListener("resize", () => engine.resize());
-
-  // Measure PillNav-style rising circle fill diameter for .pill-pdf buttons
-  function measurePdfPills() {
-    document.querySelectorAll(".pill-pdf").forEach((pill) => {
-      const w = pill.offsetWidth;
-      const h = pill.offsetHeight;
-      if (w > 0 && h > 0) {
-        const reach = Math.ceil(2 * Math.sqrt((w / 2) ** 2 + h ** 2)) + 2;
-        pill.style.setProperty("--pn-fill", `${reach}px`);
-      }
-    });
-  }
-  measurePdfPills();
-  window.addEventListener("resize", measurePdfPills);
 
   // Animation loop state
   let sSm = 0;
