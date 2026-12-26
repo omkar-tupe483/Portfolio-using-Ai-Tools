@@ -702,6 +702,17 @@ body {
   margin-top: auto;
 }
 
+.opp-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.opp-foot {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
 /* Contact */
 .contact-list {
   display: flex;
